@@ -1,3 +1,8 @@
+# MONDAY 14TH DECEMBER 2026 - THIS REPO HAS BEEN ARCHIVED.
+
+## The database-migration-service [module](https://github.com/ministryofjustice/terraform-aws-moj-data-factory-modules/tree/main/modules/database-migration-service) in the [terraform-aws-data-factory-modules](https://github.com/ministryofjustice/terraform-aws-moj-data-factory-modules) repo should be used going forward. Current pipelines have been migrated to use this module.
+
+
 <!-- BEGIN_TF_DOCS -->
 # DMS Terraform Module
 This Terraform module provisions an AWS DMS (Database Migration Service) setup for replicating data from an Oracle database to an S3-based data lake architecture.
