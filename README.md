@@ -1,4 +1,6 @@
-MONDAY 14TH DECEMBER - THIS REPO HAS BEEN ARCHIVED. The database-migration-service module in the repo: https://github.com/ministryofjustice/terraform-aws-moj-data-factory-modules/tree/main/modules/database-migration-service should be used going forward. Current pipelines have been migrated to use this module. 
+# MONDAY 14TH DECEMBER 2026 - THIS REPO HAS BEEN ARCHIVED. 
+
+## The database-migration-service [module](https://github.com/ministryofjustice/terraform-aws-moj-data-factory-modules/tree/main/modules/database-migration-service) in the [terraform-aws-data-factory-modules](https://github.com/ministryofjustice/terraform-aws-moj-data-factory-modules) repo should be used going forward. Current pipelines have been migrated to use this module. 
 
 
 <!-- BEGIN_TF_DOCS -->
